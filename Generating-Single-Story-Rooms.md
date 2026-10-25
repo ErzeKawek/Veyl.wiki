@@ -46,14 +46,9 @@ All Rooms must follow these Strict Guidelines.
 
 ### Single Cell Rooms
 
-All Single cell room need to have a square shape. (e.g. 6X6)\
-They also need to have the blockSingle guide block on top of their openings (i am using Cobblestone as an Example)\
-Single Cell Rooms need to have 5 variants : 
-1. A Straight Room (I)
-2. A Turning Room (L)
-3. A Three Way Room (T)
-4. A Cross Room (+)
-5. A Dead End (nub)
+1x1 pieces. They must be exactly cell_size wide and deep (for example, 8x?x8 with cell_size 8).
+- Put one guide block on the top rim at each opening, on the outer edge row.
+- Build one orientation of each shape (nub, straight, corner, 3-way, 4-way). The generator rotates them.
 
 For a more comprehensive guide. See the image below :
 
@@ -61,9 +56,10 @@ For a more comprehensive guide. See the image below :
 
 ### Multi Cell Rooms
 
-Multi Cell rooms need to be a multiply of the Cell Size (e.g. 2X3).\
-They also must use the blockMulti guide block on their openings (i am using Mossy Cobblestone as an Example).\
+Multi-cell rooms and the start room. The size must be cells x cell_size. A 2x1 hallway is 16x?x8.\
+Use the level's multi guide block at each opening.\
 For a more comprehensive guide. See the Image Below : 
+
 ![Multi](https://raw.githubusercontent.com/ErzeKawek/Veyl/refs/heads/v1-26.3/img/MultiGuideSM.png)
 
 ### Generating The Rooms
