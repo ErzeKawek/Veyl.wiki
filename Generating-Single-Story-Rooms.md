@@ -1,4 +1,4 @@
-# How to Generate rooms
+# How to Generate Rooms
 To Generate rooms you will need to create a room registry. (I Am using RoomRegistry name as an Example)
 
 ## Single Story Generation
